@@ -16,8 +16,8 @@ export const Card = ({
 }) => {
   return (
     <>
-      <div className="card d-flex flex-column flex-md-row p-5 text-start  ">
-        <div className="d-flex gap-md-4">
+      <div className="card d-flex flex-column flex-md-row p-5 ps-1 text-start  ">
+        <div className="d-flex gap-2 gap-md-4">
           <img src={image} alt="" className="card-img-top " />
           <div className="d-flex flex-column justify-content-center">
             <div className="d-flex  gap-3 align-items-center">
