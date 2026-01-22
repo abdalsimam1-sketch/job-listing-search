@@ -1,0 +1,39 @@
+.nav {
+  background-image: url(/public/assets/images/bg-header-desktop.svg);
+  background-color: hsl(180, 29%, 50%);
+  height: 140px;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.body {
+  font-family: "Courier New", Courier, monospace;
+}
+
+.card img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.card .new {
+  background-color: hsl(180, 29%, 50%) !important;
+}
+.company {
+  color: hsl(180, 29%, 50%);
+  font-weight: bold;
+  font-size: 1.2.rem;
+}
+.card-img-top {
+  width: 10rem;
+}
+.level-role {
+  font-weight: bold;
+}
+.language-badge {
+  background-color: hsl(180, 29%, 50%) !important;
+}
+@media (max-width: 768px) {
+  .nav {
+    background-attachment: url(/public/assets/images/bg-header-mobile.svg);
+  }
+}
